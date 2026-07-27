@@ -1,0 +1,21 @@
+.DS_Store
+**/.DS_Store
+
+# Xcode user-local state
+*.xcuserstate
+xcuserdata/
+**/xcuserdata/
+CyberPaw.xcodeproj/xcshareddata/xcschemes/*.xcscheme
+
+# Python and generated output
+.venv/
+__pycache__/
+*.py[cod]
+backend/generated/
+outputs/
+tmp/
+
+# Local environment files
+.env
+.env.*
+!.env.example

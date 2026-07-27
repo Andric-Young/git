@@ -1,0 +1,21 @@
+{
+  "proposedMutations": [
+    {
+      "id": "60000000-0000-0000-0000-000000000001",
+      "operation": "APPEND",
+      "targetMemoryID": null,
+      "canonicalKey": "preferred_planning_style",
+      "kind": "preference",
+      "assertion": "User prefers short morning planning sessions.",
+      "confidence": 0.74,
+      "validFrom": "2026-07-07T10:00:05Z",
+      "validUntil": null,
+      "evidenceIDs": [
+        "30000000-0000-5000-8000-000000000001"
+      ],
+      "supersededMemoryID": null,
+      "sensitivity": "low",
+      "rationale": "The user explicitly stated a planning preference."
+    }
+  ]
+}

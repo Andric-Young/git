@@ -1,0 +1,37 @@
+{
+  "userID": "10000000-0000-0000-0000-000000000001",
+  "sessionID": "20000000-0000-0000-0000-000000000001",
+  "events": [
+    {
+      "id": "30000000-0000-5000-8000-000000000001",
+      "userID": "10000000-0000-0000-0000-000000000001",
+      "sessionID": "20000000-0000-0000-0000-000000000001",
+      "kind": "conversationMessage",
+      "sourceType": "conversationMessage",
+      "sourceObjectID": "40000000-0000-0000-0000-000000000001",
+      "occurredAt": "2026-07-07T10:00:00Z",
+      "payload": {
+        "type": "conversationMessage",
+        "role": "user",
+        "textSnippet": "I prefer short morning planning sessions.",
+        "characterCount": 42
+      },
+      "sensitivity": "low"
+    }
+  ],
+  "conflictingMemories": [
+    {
+      "id": "50000000-0000-0000-0000-000000000001",
+      "kind": "preference",
+      "canonicalKey": "preferred_planning_style",
+      "assertion": "User prefers short planning sessions.",
+      "confidence": 0.8,
+      "validFrom": "2026-07-01T10:00:00Z",
+      "validUntil": null,
+      "sensitivity": "low",
+      "userVerified": false
+    }
+  ],
+  "currentTimestamp": "2026-07-07T10:00:05Z",
+  "localeIdentifier": "en_US"
+}
